@@ -1,2 +1,2 @@
-print("Hello from git-practice!")
-print("I'm learning Git!")
+print("Hello from the greeting branch!")
+
