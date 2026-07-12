@@ -1,2 +1,2 @@
-print("Hello from the greeting branch!")
+print("Hello from the master branch!")
 
